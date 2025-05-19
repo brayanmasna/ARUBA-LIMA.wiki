@@ -21,4 +21,15 @@ el segmento de la vlan 27
 ![image](https://github.com/user-attachments/assets/256e1971-9aae-4fb4-b0d9-ac4cd1994cdf)
 
 
+* Esta es la configuracion que actualmente tiene el ssid QS_Colaboradores,para la sede santa anita el ssid QS_Colaboradores es el unico que tiene en la parte security modo enterprise Auth servers:Radius_WIN
 
+![image](https://github.com/user-attachments/assets/0bc0f551-76ce-46a6-9171-850c36b7286d)
+
+![image](https://github.com/user-attachments/assets/b68a2079-a840-4154-ba48-e5bd08f9b8d7)
+
+![image](https://github.com/user-attachments/assets/86c1090a-6a6c-4eda-a891-9d441fcc686f)
+
+![image](https://github.com/user-attachments/assets/e2d450f5-7a71-41cb-a8eb-b032a66d9c84)
+
+* Consultas a realizar en la reunion
+     * 
