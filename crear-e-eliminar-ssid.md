@@ -27,6 +27,8 @@ el segmento de la vlan 27
 
 ![image](https://github.com/user-attachments/assets/b68a2079-a840-4154-ba48-e5bd08f9b8d7)
 
+![image](https://github.com/user-attachments/assets/18188aee-794c-49b7-bd54-f4ba2e3fd099)
+
 ![image](https://github.com/user-attachments/assets/86c1090a-6a6c-4eda-a891-9d441fcc686f)
 
 ![image](https://github.com/user-attachments/assets/e2d450f5-7a71-41cb-a8eb-b032a66d9c84)
