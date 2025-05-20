@@ -35,3 +35,6 @@ el segmento de la vlan 27
 
 * Consultas a realizar en la reunion
      * 
+
+* iNDICE
+https://community.arubanetworks.com/discussion/C-8x-how-to-create-a-wlan-from-scratch
