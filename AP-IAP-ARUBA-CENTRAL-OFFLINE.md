@@ -27,7 +27,7 @@
 
 
 
-
+5. Estás son fotos tomadas antes.
 
 ![image](https://github.com/user-attachments/assets/dd74d6a2-ea53-4a9a-8ae0-632b61867e09)
 
