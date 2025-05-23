@@ -34,6 +34,21 @@ el segmento de la vlan 27
 
 ![image](https://github.com/user-attachments/assets/e2d450f5-7a71-41cb-a8eb-b032a66d9c84)
 
+
+### * Agregar nuevo servidor radius
+***
+**1. Vaya a Configuración>Autenticación>Servidores de autenticación**
+    link [agregar nuevo servidor radius](https://www.opswat.com/docs/manac/knowledge-base/how-do-i-send-radius-accounting-to-nac-for-aruba-mobi)
+
+
+
+
+
+
+
+
+
+
 * Consultas a realizar en la reunion
      * 
 
