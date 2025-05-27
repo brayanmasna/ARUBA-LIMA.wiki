@@ -33,6 +33,11 @@ Solucion del problema:
 
 ![image](https://github.com/user-attachments/assets/f39810f0-79fd-4c7c-bdac-03dcd9ffde53)
 
+**5. Finalmente tenemos todos los switches en Up**
+
+![574d462b8ca245a9818257931e96576b 1](https://github.com/user-attachments/assets/65285576-ea2e-4a11-8445-1ad3fef4c5b0)
+
+
 
 INDICE
 
